@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://computing-healthy-jvc-consultant.trycloudflare.com/api/:path*"
+      "destination": "https://adventure-lips-metabolism-older.trycloudflare.com/api/:path*"
     },
     {
       "source": "/((?!assets/|.*\\..*).*)",
